@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://psicanalise-do-cotidiano.netlify.app/sitemap.xml
